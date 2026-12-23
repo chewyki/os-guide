@@ -81,3 +81,11 @@ document.getElementById('choice-form').addEventListener('submit', function (even
   document.getElementById('result-link').href = link;
   document.getElementById('result').hidden = false;
 });
+
+// GitHub Pages и локальный предпросмотр не обрабатывают Netlify Forms.
+const contactForm = document.getElementById('contact-form');
+if (location.hostname.endsWith('.github.io') || ['localhost', '127.0.0.1', ''].includes(location.hostname)) {
+  document.getElementById('contact-host-note').hidden = false;
+  document.getElementById('contact-submit').disabled = true;
+  contactForm.addEventListener('submit', function (event) { event.preventDefault(); });
+}

@@ -46,6 +46,7 @@
      <a href="#choice">
       Подбор ОС
      </a>
+     <a href="#contact">Обратная связь</a>
     </nav>
    </div>
   </header>
@@ -1572,6 +1573,32 @@
     <p class="note">
      Перед установкой ОС проверьте поддержку процессора, драйверов и программ, а также сделайте резервную копию данных.
     </p>
+   </section>
+   <section class="page" id="contact">
+    <a class="back" href="#home">← Главная</a>
+    <h1>Обратная связь</h1>
+    <p class="lead">Есть вопрос об операционных системах или предложение по улучшению сайта? Напишите нам.</p>
+    <div class="contact-layout">
+     <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+      <input type="hidden" name="form-name" value="contact">
+      <p hidden><label>Не заполняйте это поле <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <h2>Ваше сообщение</h2>
+      <div class="form-grid">
+       <div><label for="contact-name">Имя</label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Ваше имя" required></div>
+       <div><label for="contact-email">Электронная почта</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="mail@example.com" required></div>
+       <div class="wide"><label for="contact-topic">Тема обращения</label><select id="contact-topic" name="topic" required><option value="">Выберите тему</option><option>Windows</option><option>Linux</option><option>macOS</option><option>Выбор операционной системы</option><option>Предложения по сайту</option><option>Другое</option></select></div>
+       <div class="wide"><label for="contact-message">Сообщение</label><textarea id="contact-message" name="message" rows="6" maxlength="3000" placeholder="Напишите ваш вопрос или предложение" required></textarea></div>
+      </div>
+      <p class="note">Укажите электронную почту, если хотите получить ответ. Не отправляйте пароли или другие конфиденциальные данные.</p>
+      <p id="contact-host-note" class="contact-notice" hidden>Отправка сообщений доступна в версии сайта, опубликованной на Netlify с включённым Netlify Forms.</p>
+      <button class="button" id="contact-submit" type="submit">Отправить сообщение</button>
+     </form>
+     <aside class="choice-result">
+      <h2>О чём можно написать?</h2>
+      <ul><li>Вопросы о Windows, Linux и macOS.</li><li>Совместимость ОС с оборудованием.</li><li>Ошибки или неточности в материалах.</li><li>Идеи для новых разделов сайта.</li></ul>
+      <p class="note">Сообщения поступают владельцу сайта через сервис Netlify Forms.</p>
+     </aside>
+    </div>
    </section>
   </main>
   <footer>
